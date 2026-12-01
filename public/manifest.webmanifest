@@ -1,0 +1,14 @@
+{
+  "name": "Earshot",
+  "short_name": "Earshot",
+  "description": "Send text and Wi-Fi details to a nearby device as sound. Works with no network.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#171719",
+  "theme_color": "#171719",
+  "icons": [
+    { "src": "icon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" }
+  ]
+}
